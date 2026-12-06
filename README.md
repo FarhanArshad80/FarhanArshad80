@@ -1,28 +1,10 @@
-
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:161B22&height=15&section=header" width="100%"/>
-
-<br/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:0077B6&height=110&section=header"/>
+</div>
 
 # Farhan Arshad
 
-<h3>
-  <span style="color:#58A6FF;">AI Engineer</span>
-</h3>
+AI Engineer focused on Autonomous AI Agents and Business Automation.
 
-<p>
-  <b>Building Autonomous AI Agents</b><br/>
-  <b>& Intelligent Business Workflows</b>
-</p>
-
-<p>
-  Designing AI-powered solutions to automate business processes<br/>
-  and solve real-world problems.
-</p>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:161B22,100:0D1117&height=15&section=footer" width="100%"/>
-
-</div>
+I design and build intelligent AI workflows to automate business processes and solve real-world problems.
+```
