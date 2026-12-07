@@ -4,6 +4,6 @@
 
 # Farhan Arshad
 
-AI Engineer focused on Autonomous AI Agents and Business Automation.
+AI Engineer focused on AI Agents and Business Automation.
 
 I design and build intelligent AI workflows to automate business processes and solve real-world problems.
